@@ -37,9 +37,9 @@
   --sidebar-accent-foreground: hsl(222, 84%, 5%);
   --sidebar-border: hsl(214, 32%, 91%);
   --sidebar-ring: hsl(210, 83%, 53%);
-  --font-sans: Inter, system-ui, sans-serif;
-  --font-serif: Georgia, serif;
-  --font-mono: Menlo, monospace;
+  --font-sans: Inter;
+  --font-serif: Architects Daughter;
+  --font-mono: Architects Daughter;
   --radius: 0.5rem;
 }
 
